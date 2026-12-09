@@ -1,0 +1,602 @@
+[
+  {
+    "rank": 1,
+    "id": "vercel-labs/skills/find-skills",
+    "name": "find-skills",
+    "source": "vercel-labs/skills",
+    "installs": 4742171,
+    "weeklyInstalls": [
+      121189,
+      121665,
+      115285,
+      110096,
+      109742,
+      112607,
+      108632,
+      104479
+    ],
+    "isOfficial": true,
+    "url": "https://skills.sh/vercel-labs/skills/find-skills",
+    "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express…"
+  },
+  {
+    "rank": 2,
+    "id": "vercel-labs/agent-browser/agent-browser",
+    "name": "agent-browser",
+    "source": "vercel-labs/agent-browser",
+    "installs": 1945521,
+    "weeklyInstalls": [
+      75456,
+      78806,
+      86942,
+      103297,
+      102954,
+      111582,
+      120000,
+      120715
+    ],
+    "isOfficial": true,
+    "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
+    "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking…"
+  },
+  {
+    "rank": 3,
+    "id": "designed-by-ai/skills/design-mobile-apps",
+    "name": "design-mobile-apps",
+    "source": "designed-by-ai/skills",
+    "installs": 1907543,
+    "weeklyInstalls": [
+      140289,
+      136799,
+      136787,
+      138882,
+      136332,
+      138427,
+      134993,
+      139723
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/designed-by-ai/skills/design-mobile-apps",
+    "description": "Design mobile app screens with Sleek, edit Sleek projects, and implement their designs in React Native or HTML."
+  },
+  {
+    "rank": 4,
+    "id": "heygen-com/hyperframes/hyperframes-cli",
+    "name": "hyperframes-cli",
+    "source": "heygen-com/hyperframes",
+    "installs": 1879571,
+    "weeklyInstalls": [
+      158584,
+      144957,
+      125767,
+      103285,
+      103703,
+      95042,
+      90542,
+      84467
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli",
+    "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures."
+  },
+  {
+    "rank": 5,
+    "id": "heygen-com/hyperframes/hyperframes",
+    "name": "hyperframes",
+    "source": "heygen-com/hyperframes",
+    "installs": 1851142,
+    "weeklyInstalls": [
+      155691,
+      156397,
+      121306,
+      103215,
+      104944,
+      97471,
+      93639,
+      86351
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/heygen-com/hyperframes/hyperframes",
+    "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts,…"
+  },
+  {
+    "rank": 6,
+    "id": "heygen-com/hyperframes/media-use",
+    "name": "media-use",
+    "source": "heygen-com/hyperframes",
+    "installs": 1754271,
+    "weeklyInstalls": [
+      147528,
+      150801,
+      125622,
+      104156,
+      103911,
+      96441,
+      91832,
+      83918
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/heygen-com/hyperframes/media-use",
+    "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour…"
+  },
+  {
+    "rank": 7,
+    "id": "flowkit-labs/skills/reddit-automation",
+    "name": "reddit-automation",
+    "source": "flowkit-labs/skills",
+    "installs": 1738107,
+    "weeklyInstalls": [
+      96986,
+      103833,
+      104996,
+      98412,
+      97088,
+      105895,
+      100065,
+      101224
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/flowkit-labs/skills/reddit-automation",
+    "description": "Find Reddit threads where people are genuinely asking for what you offer, then draft short, genuinely helpful replies — disclosing your affiliation honestly…"
+  },
+  {
+    "rank": 8,
+    "id": "mattpocock/skills/grill-me",
+    "name": "grill-me",
+    "source": "mattpocock/skills",
+    "installs": 1688572,
+    "weeklyInstalls": [
+      52386,
+      48664,
+      43368,
+      41260,
+      38630,
+      37978,
+      39604,
+      38332
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/grill-me",
+    "description": "A relentless interview to sharpen a plan or design."
+  },
+  {
+    "rank": 9,
+    "id": "heygen-com/hyperframes/hyperframes-registry",
+    "name": "hyperframes-registry",
+    "source": "heygen-com/hyperframes",
+    "installs": 1620272,
+    "weeklyInstalls": [
+      99554,
+      111877,
+      117525,
+      98018,
+      97534,
+      93179,
+      89429,
+      81612
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-registry",
+    "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map…"
+  },
+  {
+    "rank": 10,
+    "id": "mattpocock/skills/grill-with-docs",
+    "name": "grill-with-docs",
+    "source": "mattpocock/skills",
+    "installs": 1434709,
+    "weeklyInstalls": [
+      44944,
+      41171,
+      37516,
+      35476,
+      30875,
+      29603,
+      31666,
+      30173
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/grill-with-docs",
+    "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go."
+  },
+  {
+    "rank": 11,
+    "id": "mattpocock/skills/improve-codebase-architecture",
+    "name": "improve-codebase-architecture",
+    "source": "mattpocock/skills",
+    "installs": 1363376,
+    "weeklyInstalls": [
+      42480,
+      38894,
+      38379,
+      33691,
+      28230,
+      26504,
+      27832,
+      26920
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/improve-codebase-architecture",
+    "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+  },
+  {
+    "rank": 12,
+    "id": "mattpocock/skills/tdd",
+    "name": "tdd",
+    "source": "mattpocock/skills",
+    "installs": 1338788,
+    "weeklyInstalls": [
+      44593,
+      39153,
+      35932,
+      32876,
+      28168,
+      27037,
+      28884,
+      27625
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/tdd",
+    "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
+  },
+  {
+    "rank": 13,
+    "id": "mattpocock/skills/grilling",
+    "name": "grilling",
+    "source": "mattpocock/skills",
+    "installs": 1250758,
+    "weeklyInstalls": [
+      52706,
+      47202,
+      46289,
+      40707,
+      37091,
+      39258,
+      42098,
+      40707
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/grilling",
+    "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases."
+  },
+  {
+    "rank": 14,
+    "id": "mattpocock/skills/setup-matt-pocock-skills",
+    "name": "setup-matt-pocock-skills",
+    "source": "mattpocock/skills",
+    "installs": 1239096,
+    "weeklyInstalls": [
+      40522,
+      35702,
+      36026,
+      30479,
+      26686,
+      25799,
+      26697,
+      24974
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+    "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the…"
+  },
+  {
+    "rank": 15,
+    "id": "mattpocock/skills/handoff",
+    "name": "handoff",
+    "source": "mattpocock/skills",
+    "installs": 1231553,
+    "weeklyInstalls": [
+      43967,
+      39160,
+      35344,
+      32356,
+      27123,
+      25991,
+      27151,
+      27060
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/handoff",
+    "description": "Compact the current conversation into a handoff document for another agent to pick up."
+  },
+  {
+    "rank": 16,
+    "id": "anthropics/skills/frontend-design",
+    "name": "frontend-design",
+    "source": "anthropics/skills",
+    "installs": 1229924,
+    "weeklyInstalls": [
+      27828,
+      29060,
+      30354,
+      30893,
+      30153,
+      31137,
+      31845,
+      31105
+    ],
+    "isOfficial": true,
+    "url": "https://skills.sh/anthropics/skills/frontend-design",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making…"
+  },
+  {
+    "rank": 17,
+    "id": "mattpocock/skills/prototype",
+    "name": "prototype",
+    "source": "mattpocock/skills",
+    "installs": 1172788,
+    "weeklyInstalls": [
+      38015,
+      34602,
+      32445,
+      30624,
+      26713,
+      25606,
+      27248,
+      26576
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/prototype",
+    "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a…"
+  },
+  {
+    "rank": 18,
+    "id": "uizze.sh/ui-taste",
+    "name": "ui-taste",
+    "source": "uizze.sh",
+    "installs": 1169883,
+    "weeklyInstalls": [
+      106978,
+      92139,
+      172470,
+      161684,
+      32686,
+      1430,
+      70181,
+      1437
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/uizze.sh/ui-taste",
+    "description": ""
+  },
+  {
+    "rank": 19,
+    "id": "mattpocock/skills/triage",
+    "name": "triage",
+    "source": "mattpocock/skills",
+    "installs": 1159607,
+    "weeklyInstalls": [
+      37352,
+      33488,
+      30497,
+      28197,
+      24497,
+      23416,
+      24524,
+      23538
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/triage",
+    "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+  },
+  {
+    "rank": 20,
+    "id": "101-skills/superpowers/ai-video-generation",
+    "name": "ai-video-generation",
+    "source": "101-skills/superpowers",
+    "installs": 1142885,
+    "weeklyInstalls": [
+      67895,
+      67605,
+      58925,
+      67964,
+      36175,
+      32699,
+      32639,
+      32580
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/101-skills/superpowers/ai-video-generation",
+    "description": "Generate AI videos with Google Veo, Seedance 2.5, Kling, HappyHorse, Wan, Grok and 40+ models via inference.sh CLI. Models: Veo 3.1, Seedance 2.5, Kling v4,…"
+  },
+  {
+    "rank": 21,
+    "id": "101-skills/superpowers/ai-image-generation",
+    "name": "ai-image-generation",
+    "source": "101-skills/superpowers",
+    "installs": 1139424,
+    "weeklyInstalls": [
+      67708,
+      67369,
+      58684,
+      67667,
+      35850,
+      32293,
+      32233,
+      32121
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/101-skills/superpowers/ai-image-generation",
+    "description": "Generate AI images with GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve and 50+ models via inference.sh CLI. Models: GPT-Image-2.6 Flare, GPT-Image-2.6…"
+  },
+  {
+    "rank": 22,
+    "id": "101-skills/superpowers/twitter-automation",
+    "name": "twitter-automation",
+    "source": "101-skills/superpowers",
+    "installs": 1138803,
+    "weeklyInstalls": [
+      67614,
+      67281,
+      58589,
+      67620,
+      35806,
+      32248,
+      32194,
+      32089
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/101-skills/superpowers/twitter-automation",
+    "description": "Automate Twitter/X with posting, engagement, and user management via inference.sh CLI. Apps: x/post-create (text and media), x/post-like, x/post-retweet,…"
+  },
+  {
+    "rank": 23,
+    "id": "101-skills/superpowers/ai-avatar-video",
+    "name": "ai-avatar-video",
+    "source": "101-skills/superpowers",
+    "installs": 1138615,
+    "weeklyInstalls": [
+      67623,
+      67288,
+      58592,
+      67632,
+      35818,
+      32264,
+      32216,
+      32096
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/101-skills/superpowers/ai-avatar-video",
+    "description": "Create AI avatar and talking head videos via inference.sh CLI. Recommended: P-Video-Avatar (fastest, cheapest, built-in TTS). Also: OmniHuman, Fabric,…"
+  },
+  {
+    "rank": 24,
+    "id": "mattpocock/skills/domain-modeling",
+    "name": "domain-modeling",
+    "source": "mattpocock/skills",
+    "installs": 1090913,
+    "weeklyInstalls": [
+      43971,
+      39443,
+      36477,
+      33611,
+      30217,
+      30086,
+      32854,
+      31425
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/domain-modeling",
+    "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
+  },
+  {
+    "rank": 25,
+    "id": "mattpocock/skills/codebase-design",
+    "name": "codebase-design",
+    "source": "mattpocock/skills",
+    "installs": 1053297,
+    "weeklyInstalls": [
+      42898,
+      37697,
+      38595,
+      33857,
+      28531,
+      27612,
+      29314,
+      27150
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/codebase-design",
+    "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a…"
+  },
+  {
+    "rank": 26,
+    "id": "remotion-dev/skills/remotion-best-practices",
+    "name": "remotion-best-practices",
+    "source": "remotion-dev/skills",
+    "installs": 1041398,
+    "weeklyInstalls": [
+      37218,
+      42697,
+      45239,
+      47586,
+      56019,
+      59194,
+      63110,
+      64544
+    ],
+    "isOfficial": true,
+    "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
+    "description": "Router for all Remotion skills"
+  },
+  {
+    "rank": 27,
+    "id": "mattpocock/skills/teach",
+    "name": "teach",
+    "source": "mattpocock/skills",
+    "installs": 1037475,
+    "weeklyInstalls": [
+      39566,
+      35109,
+      31831,
+      29536,
+      25831,
+      24380,
+      25211,
+      23386
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/teach",
+    "description": "Teach the user a new skill or concept, within this workspace."
+  },
+  {
+    "rank": 28,
+    "id": "mattpocock/skills/diagnosing-bugs",
+    "name": "diagnosing-bugs",
+    "source": "mattpocock/skills",
+    "installs": 1026191,
+    "weeklyInstalls": [
+      42643,
+      37477,
+      34921,
+      31964,
+      27312,
+      26184,
+      27618,
+      25884
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
+    "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow."
+  },
+  {
+    "rank": 29,
+    "id": "heygen-com/hyperframes/hyperframes-animation",
+    "name": "hyperframes-animation",
+    "source": "heygen-com/hyperframes",
+    "installs": 1005964,
+    "weeklyInstalls": [
+      148755,
+      64260,
+      335,
+      243,
+      223,
+      122,
+      130,
+      119
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/heygen-com/hyperframes/hyperframes-animation",
+    "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven…"
+  },
+  {
+    "rank": 30,
+    "id": "mattpocock/skills/code-review",
+    "name": "code-review",
+    "source": "mattpocock/skills",
+    "installs": 991798,
+    "weeklyInstalls": [
+      44784,
+      38605,
+      38125,
+      33766,
+      28371,
+      27348,
+      29019,
+      27705
+    ],
+    "isOfficial": false,
+    "url": "https://skills.sh/mattpocock/skills/code-review",
+    "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding…"
+  }
+]
