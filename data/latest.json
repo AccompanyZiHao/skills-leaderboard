@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "top30": [
     {
       "rank": 1,
       "id": "vercel-labs/skills/find-skills",
       "name": "find-skills",
       "source": "vercel-labs/skills",
-      "installs": 4890604,
+      "installs": 4900246,
       "weeklyInstalls": [
         115285,
         110096,
@@ -26,7 +26,7 @@
       "id": "vercel-labs/agent-browser/agent-browser",
       "name": "agent-browser",
       "source": "vercel-labs/agent-browser",
-      "installs": 2169340,
+      "installs": 2194062,
       "weeklyInstalls": [
         86934,
         103294,
@@ -46,7 +46,7 @@
       "id": "designed-by-ai/skills/design-mobile-apps",
       "name": "design-mobile-apps",
       "source": "designed-by-ai/skills",
-      "installs": 2118128,
+      "installs": 2118261,
       "weeklyInstalls": [
         136787,
         138882,
@@ -66,7 +66,7 @@
       "id": "heygen-com/hyperframes/hyperframes-cli",
       "name": "hyperframes-cli",
       "source": "heygen-com/hyperframes",
-      "installs": 2001336,
+      "installs": 2011919,
       "weeklyInstalls": [
         125767,
         103285,
@@ -86,7 +86,7 @@
       "id": "heygen-com/hyperframes/hyperframes",
       "name": "hyperframes",
       "source": "heygen-com/hyperframes",
-      "installs": 1976981,
+      "installs": 1987582,
       "weeklyInstalls": [
         121306,
         103215,
@@ -106,7 +106,7 @@
       "id": "heygen-com/hyperframes/media-use",
       "name": "media-use",
       "source": "heygen-com/hyperframes",
-      "installs": 1874456,
+      "installs": 1884871,
       "weeklyInstalls": [
         125622,
         104156,
@@ -126,7 +126,7 @@
       "id": "mattpocock/skills/grill-me",
       "name": "grill-me",
       "source": "mattpocock/skills",
-      "installs": 1747704,
+      "installs": 1752858,
       "weeklyInstalls": [
         43368,
         41260,
@@ -143,30 +143,10 @@
     },
     {
       "rank": 8,
-      "id": "flowkit-labs/skills/reddit-automation",
-      "name": "reddit-automation",
-      "source": "flowkit-labs/skills",
-      "installs": 1738365,
-      "weeklyInstalls": [
-        104996,
-        98412,
-        97088,
-        105895,
-        100065,
-        101224,
-        33557,
-        134
-      ],
-      "isOfficial": false,
-      "url": "https://skills.sh/flowkit-labs/skills/reddit-automation",
-      "description": "Find Reddit threads where people are genuinely asking for what you offer, then draft short, genuinely helpful replies — disclosing your affiliation honestly…"
-    },
-    {
-      "rank": 9,
       "id": "heygen-com/hyperframes/hyperframes-registry",
       "name": "hyperframes-registry",
       "source": "heygen-com/hyperframes",
-      "installs": 1737298,
+      "installs": 1747570,
       "weeklyInstalls": [
         117525,
         98018,
@@ -182,11 +162,31 @@
       "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map…"
     },
     {
+      "rank": 9,
+      "id": "flowkit-labs/skills/reddit-automation",
+      "name": "reddit-automation",
+      "source": "flowkit-labs/skills",
+      "installs": 1738382,
+      "weeklyInstalls": [
+        104996,
+        98412,
+        97088,
+        105895,
+        100065,
+        101224,
+        33557,
+        134
+      ],
+      "isOfficial": false,
+      "url": "https://skills.sh/flowkit-labs/skills/reddit-automation",
+      "description": "Find Reddit threads where people are genuinely asking for what you offer, then draft short, genuinely helpful replies — disclosing your affiliation honestly…"
+    },
+    {
       "rank": 10,
       "id": "mattpocock/skills/grill-with-docs",
       "name": "grill-with-docs",
       "source": "mattpocock/skills",
-      "installs": 1480839,
+      "installs": 1484804,
       "weeklyInstalls": [
         37516,
         35476,
@@ -206,7 +206,7 @@
       "id": "mattpocock/skills/improve-codebase-architecture",
       "name": "improve-codebase-architecture",
       "source": "mattpocock/skills",
-      "installs": 1404083,
+      "installs": 1407642,
       "weeklyInstalls": [
         38379,
         33691,
@@ -226,7 +226,7 @@
       "id": "mattpocock/skills/tdd",
       "name": "tdd",
       "source": "mattpocock/skills",
-      "installs": 1382219,
+      "installs": 1385912,
       "weeklyInstalls": [
         35932,
         32876,
@@ -246,7 +246,7 @@
       "id": "mattpocock/skills/grilling",
       "name": "grilling",
       "source": "mattpocock/skills",
-      "installs": 1313187,
+      "installs": 1318582,
       "weeklyInstalls": [
         46289,
         40707,
@@ -266,7 +266,7 @@
       "id": "anthropics/skills/frontend-design",
       "name": "frontend-design",
       "source": "anthropics/skills",
-      "installs": 1281000,
+      "installs": 1284947,
       "weeklyInstalls": [
         30354,
         30893,
@@ -286,7 +286,7 @@
       "id": "mattpocock/skills/setup-matt-pocock-skills",
       "name": "setup-matt-pocock-skills",
       "source": "mattpocock/skills",
-      "installs": 1277702,
+      "installs": 1281132,
       "weeklyInstalls": [
         36026,
         30479,
@@ -306,7 +306,7 @@
       "id": "mattpocock/skills/handoff",
       "name": "handoff",
       "source": "mattpocock/skills",
-      "installs": 1273305,
+      "installs": 1276806,
       "weeklyInstalls": [
         35344,
         32356,
@@ -326,7 +326,7 @@
       "id": "uizze.sh/ui-taste",
       "name": "ui-taste",
       "source": "uizze.sh",
-      "installs": 1246283,
+      "installs": 1265463,
       "weeklyInstalls": [
         172470,
         161684,
@@ -346,7 +346,7 @@
       "id": "mattpocock/skills/prototype",
       "name": "prototype",
       "source": "mattpocock/skills",
-      "installs": 1213431,
+      "installs": 1216893,
       "weeklyInstalls": [
         32445,
         30624,
@@ -366,7 +366,7 @@
       "id": "mattpocock/skills/triage",
       "name": "triage",
       "source": "mattpocock/skills",
-      "installs": 1195267,
+      "installs": 1198480,
       "weeklyInstalls": [
         30497,
         28197,
@@ -386,7 +386,7 @@
       "id": "101-skills/superpowers/ai-video-generation",
       "name": "ai-video-generation",
       "source": "101-skills/superpowers",
-      "installs": 1178938,
+      "installs": 1181957,
       "weeklyInstalls": [
         58925,
         67964,
@@ -406,7 +406,7 @@
       "id": "101-skills/superpowers/ai-image-generation",
       "name": "ai-image-generation",
       "source": "101-skills/superpowers",
-      "installs": 1174938,
+      "installs": 1177903,
       "weeklyInstalls": [
         58684,
         67667,
@@ -426,7 +426,7 @@
       "id": "101-skills/superpowers/twitter-automation",
       "name": "twitter-automation",
       "source": "101-skills/superpowers",
-      "installs": 1174258,
+      "installs": 1177216,
       "weeklyInstalls": [
         58589,
         67620,
@@ -446,7 +446,7 @@
       "id": "101-skills/superpowers/ai-avatar-video",
       "name": "ai-avatar-video",
       "source": "101-skills/superpowers",
-      "installs": 1174088,
+      "installs": 1177050,
       "weeklyInstalls": [
         58592,
         67632,
@@ -463,30 +463,10 @@
     },
     {
       "rank": 24,
-      "id": "mattpocock/skills/domain-modeling",
-      "name": "domain-modeling",
-      "source": "mattpocock/skills",
-      "installs": 1137981,
-      "weeklyInstalls": [
-        36477,
-        33611,
-        30217,
-        30086,
-        32854,
-        31425,
-        30530,
-        28307
-      ],
-      "isOfficial": false,
-      "url": "https://skills.sh/mattpocock/skills/domain-modeling",
-      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
-    },
-    {
-      "rank": 25,
       "id": "remotion-dev/skills/remotion-best-practices",
       "name": "remotion-best-practices",
       "source": "remotion-dev/skills",
-      "installs": 1134687,
+      "installs": 1142212,
       "weeklyInstalls": [
         45239,
         47586,
@@ -502,11 +482,31 @@
       "description": "Router for all Remotion skills"
     },
     {
+      "rank": 25,
+      "id": "mattpocock/skills/domain-modeling",
+      "name": "domain-modeling",
+      "source": "mattpocock/skills",
+      "installs": 1142018,
+      "weeklyInstalls": [
+        36477,
+        33611,
+        30217,
+        30086,
+        32854,
+        31425,
+        30530,
+        28307
+      ],
+      "isOfficial": false,
+      "url": "https://skills.sh/mattpocock/skills/domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
+    },
+    {
       "rank": 26,
       "id": "mattpocock/skills/codebase-design",
       "name": "codebase-design",
       "source": "mattpocock/skills",
-      "installs": 1096069,
+      "installs": 1099754,
       "weeklyInstalls": [
         38595,
         33857,
@@ -526,7 +526,7 @@
       "id": "mattpocock/skills/teach",
       "name": "teach",
       "source": "mattpocock/skills",
-      "installs": 1073857,
+      "installs": 1077102,
       "weeklyInstalls": [
         31831,
         29536,
@@ -546,7 +546,7 @@
       "id": "mattpocock/skills/diagnosing-bugs",
       "name": "diagnosing-bugs",
       "source": "mattpocock/skills",
-      "installs": 1066802,
+      "installs": 1070240,
       "weeklyInstalls": [
         34921,
         31964,
@@ -566,7 +566,7 @@
       "id": "mattpocock/skills/code-review",
       "name": "code-review",
       "source": "mattpocock/skills",
-      "installs": 1034264,
+      "installs": 1037858,
       "weeklyInstalls": [
         38125,
         33766,
@@ -586,7 +586,7 @@
       "id": "open.feishu.cn/lark-doc",
       "name": "lark-doc",
       "source": "open.feishu.cn",
-      "installs": 1017980,
+      "installs": 1021843,
       "weeklyInstalls": [
         31897,
         33955,
@@ -607,94 +607,44 @@
     "dropped": [],
     "rankChanges": [
       {
-        "id": "mattpocock/skills/codebase-design",
-        "name": "codebase-design",
-        "source": "mattpocock/skills",
-        "yesterday": 26,
-        "today": 26,
-        "change": 0,
-        "installsDiff": 3183,
-        "todayInstalls": 1096069
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes",
-        "name": "hyperframes",
+        "id": "heygen-com/hyperframes/hyperframes-registry",
+        "name": "hyperframes-registry",
         "source": "heygen-com/hyperframes",
-        "yesterday": 5,
-        "today": 5,
-        "change": 0,
-        "installsDiff": 9595,
-        "todayInstalls": 1976981
+        "yesterday": 9,
+        "today": 8,
+        "change": 1,
+        "installsDiff": 10272,
+        "todayInstalls": 1747570
       },
       {
-        "id": "mattpocock/skills/tdd",
-        "name": "tdd",
-        "source": "mattpocock/skills",
-        "yesterday": 12,
-        "today": 12,
-        "change": 0,
-        "installsDiff": 3253,
-        "todayInstalls": 1382219
-      },
-      {
-        "id": "mattpocock/skills/handoff",
-        "name": "handoff",
-        "source": "mattpocock/skills",
-        "yesterday": 16,
-        "today": 16,
-        "change": 0,
-        "installsDiff": 3137,
-        "todayInstalls": 1273305
-      },
-      {
-        "id": "mattpocock/skills/code-review",
-        "name": "code-review",
-        "source": "mattpocock/skills",
-        "yesterday": 29,
-        "today": 29,
-        "change": 0,
-        "installsDiff": 3155,
-        "todayInstalls": 1034264
-      },
-      {
-        "id": "vercel-labs/skills/find-skills",
-        "name": "find-skills",
-        "source": "vercel-labs/skills",
-        "yesterday": 1,
-        "today": 1,
-        "change": 0,
-        "installsDiff": 10690,
-        "todayInstalls": 4890604
-      },
-      {
-        "id": "mattpocock/skills/domain-modeling",
-        "name": "domain-modeling",
-        "source": "mattpocock/skills",
-        "yesterday": 24,
-        "today": 24,
-        "change": 0,
-        "installsDiff": 3446,
-        "todayInstalls": 1137981
+        "id": "flowkit-labs/skills/reddit-automation",
+        "name": "reddit-automation",
+        "source": "flowkit-labs/skills",
+        "yesterday": 8,
+        "today": 9,
+        "change": -1,
+        "installsDiff": 17,
+        "todayInstalls": 1738382
       },
       {
         "id": "remotion-dev/skills/remotion-best-practices",
         "name": "remotion-best-practices",
         "source": "remotion-dev/skills",
         "yesterday": 25,
-        "today": 25,
-        "change": 0,
-        "installsDiff": 7611,
-        "todayInstalls": 1134687
+        "today": 24,
+        "change": 1,
+        "installsDiff": 7525,
+        "todayInstalls": 1142212
       },
       {
-        "id": "101-skills/superpowers/ai-avatar-video",
-        "name": "ai-avatar-video",
-        "source": "101-skills/superpowers",
-        "yesterday": 23,
-        "today": 23,
-        "change": 0,
-        "installsDiff": 3105,
-        "todayInstalls": 1174088
+        "id": "mattpocock/skills/domain-modeling",
+        "name": "domain-modeling",
+        "source": "mattpocock/skills",
+        "yesterday": 24,
+        "today": 25,
+        "change": -1,
+        "installsDiff": 4037,
+        "todayInstalls": 1142018
       },
       {
         "id": "mattpocock/skills/teach",
@@ -703,158 +653,8 @@
         "yesterday": 27,
         "today": 27,
         "change": 0,
-        "installsDiff": 2972,
-        "todayInstalls": 1073857
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes-cli",
-        "name": "hyperframes-cli",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 4,
-        "today": 4,
-        "change": 0,
-        "installsDiff": 9516,
-        "todayInstalls": 2001336
-      },
-      {
-        "id": "101-skills/superpowers/ai-image-generation",
-        "name": "ai-image-generation",
-        "source": "101-skills/superpowers",
-        "yesterday": 21,
-        "today": 21,
-        "change": 0,
-        "installsDiff": 3109,
-        "todayInstalls": 1174938
-      },
-      {
-        "id": "mattpocock/skills/diagnosing-bugs",
-        "name": "diagnosing-bugs",
-        "source": "mattpocock/skills",
-        "yesterday": 28,
-        "today": 28,
-        "change": 0,
-        "installsDiff": 3049,
-        "todayInstalls": 1066802
-      },
-      {
-        "id": "uizze.sh/ui-taste",
-        "name": "ui-taste",
-        "source": "uizze.sh",
-        "yesterday": 17,
-        "today": 17,
-        "change": 0,
-        "installsDiff": 20739,
-        "todayInstalls": 1246283
-      },
-      {
-        "id": "mattpocock/skills/grilling",
-        "name": "grilling",
-        "source": "mattpocock/skills",
-        "yesterday": 13,
-        "today": 13,
-        "change": 0,
-        "installsDiff": 4524,
-        "todayInstalls": 1313187
-      },
-      {
-        "id": "flowkit-labs/skills/reddit-automation",
-        "name": "reddit-automation",
-        "source": "flowkit-labs/skills",
-        "yesterday": 8,
-        "today": 8,
-        "change": 0,
-        "installsDiff": 19,
-        "todayInstalls": 1738365
-      },
-      {
-        "id": "mattpocock/skills/grill-me",
-        "name": "grill-me",
-        "source": "mattpocock/skills",
-        "yesterday": 7,
-        "today": 7,
-        "change": 0,
-        "installsDiff": 4606,
-        "todayInstalls": 1747704
-      },
-      {
-        "id": "101-skills/superpowers/twitter-automation",
-        "name": "twitter-automation",
-        "source": "101-skills/superpowers",
-        "yesterday": 22,
-        "today": 22,
-        "change": 0,
-        "installsDiff": 3103,
-        "todayInstalls": 1174258
-      },
-      {
-        "id": "101-skills/superpowers/ai-video-generation",
-        "name": "ai-video-generation",
-        "source": "101-skills/superpowers",
-        "yesterday": 20,
-        "today": 20,
-        "change": 0,
-        "installsDiff": 3151,
-        "todayInstalls": 1178938
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes-registry",
-        "name": "hyperframes-registry",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 9,
-        "today": 9,
-        "change": 0,
-        "installsDiff": 9114,
-        "todayInstalls": 1737298
-      },
-      {
-        "id": "mattpocock/skills/prototype",
-        "name": "prototype",
-        "source": "mattpocock/skills",
-        "yesterday": 18,
-        "today": 18,
-        "change": 0,
-        "installsDiff": 3053,
-        "todayInstalls": 1213431
-      },
-      {
-        "id": "designed-by-ai/skills/design-mobile-apps",
-        "name": "design-mobile-apps",
-        "source": "designed-by-ai/skills",
-        "yesterday": 3,
-        "today": 3,
-        "change": 0,
-        "installsDiff": 461,
-        "todayInstalls": 2118128
-      },
-      {
-        "id": "mattpocock/skills/grill-with-docs",
-        "name": "grill-with-docs",
-        "source": "mattpocock/skills",
-        "yesterday": 10,
-        "today": 10,
-        "change": 0,
-        "installsDiff": 3475,
-        "todayInstalls": 1480839
-      },
-      {
-        "id": "mattpocock/skills/setup-matt-pocock-skills",
-        "name": "setup-matt-pocock-skills",
-        "source": "mattpocock/skills",
-        "yesterday": 15,
-        "today": 15,
-        "change": 0,
-        "installsDiff": 3085,
-        "todayInstalls": 1277702
-      },
-      {
-        "id": "mattpocock/skills/triage",
-        "name": "triage",
-        "source": "mattpocock/skills",
-        "yesterday": 19,
-        "today": 19,
-        "change": 0,
-        "installsDiff": 2842,
-        "todayInstalls": 1195267
+        "installsDiff": 3245,
+        "todayInstalls": 1077102
       },
       {
         "id": "heygen-com/hyperframes/media-use",
@@ -863,18 +663,28 @@
         "yesterday": 6,
         "today": 6,
         "change": 0,
-        "installsDiff": 9294,
-        "todayInstalls": 1874456
+        "installsDiff": 10415,
+        "todayInstalls": 1884871
       },
       {
-        "id": "anthropics/skills/frontend-design",
-        "name": "frontend-design",
-        "source": "anthropics/skills",
-        "yesterday": 14,
-        "today": 14,
+        "id": "101-skills/superpowers/ai-video-generation",
+        "name": "ai-video-generation",
+        "source": "101-skills/superpowers",
+        "yesterday": 20,
+        "today": 20,
         "change": 0,
-        "installsDiff": 3582,
-        "todayInstalls": 1281000
+        "installsDiff": 3019,
+        "todayInstalls": 1181957
+      },
+      {
+        "id": "uizze.sh/ui-taste",
+        "name": "ui-taste",
+        "source": "uizze.sh",
+        "yesterday": 17,
+        "today": 17,
+        "change": 0,
+        "installsDiff": 19180,
+        "todayInstalls": 1265463
       },
       {
         "id": "open.feishu.cn/lark-doc",
@@ -883,8 +693,48 @@
         "yesterday": 30,
         "today": 30,
         "change": 0,
-        "installsDiff": 3049,
-        "todayInstalls": 1017980
+        "installsDiff": 3863,
+        "todayInstalls": 1021843
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes-cli",
+        "name": "hyperframes-cli",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 4,
+        "today": 4,
+        "change": 0,
+        "installsDiff": 10583,
+        "todayInstalls": 2011919
+      },
+      {
+        "id": "mattpocock/skills/prototype",
+        "name": "prototype",
+        "source": "mattpocock/skills",
+        "yesterday": 18,
+        "today": 18,
+        "change": 0,
+        "installsDiff": 3462,
+        "todayInstalls": 1216893
+      },
+      {
+        "id": "designed-by-ai/skills/design-mobile-apps",
+        "name": "design-mobile-apps",
+        "source": "designed-by-ai/skills",
+        "yesterday": 3,
+        "today": 3,
+        "change": 0,
+        "installsDiff": 133,
+        "todayInstalls": 2118261
+      },
+      {
+        "id": "mattpocock/skills/triage",
+        "name": "triage",
+        "source": "mattpocock/skills",
+        "yesterday": 19,
+        "today": 19,
+        "change": 0,
+        "installsDiff": 3213,
+        "todayInstalls": 1198480
       },
       {
         "id": "vercel-labs/agent-browser/agent-browser",
@@ -893,8 +743,48 @@
         "yesterday": 2,
         "today": 2,
         "change": 0,
-        "installsDiff": 12663,
-        "todayInstalls": 2169340
+        "installsDiff": 24722,
+        "todayInstalls": 2194062
+      },
+      {
+        "id": "mattpocock/skills/grilling",
+        "name": "grilling",
+        "source": "mattpocock/skills",
+        "yesterday": 13,
+        "today": 13,
+        "change": 0,
+        "installsDiff": 5395,
+        "todayInstalls": 1318582
+      },
+      {
+        "id": "mattpocock/skills/setup-matt-pocock-skills",
+        "name": "setup-matt-pocock-skills",
+        "source": "mattpocock/skills",
+        "yesterday": 15,
+        "today": 15,
+        "change": 0,
+        "installsDiff": 3430,
+        "todayInstalls": 1281132
+      },
+      {
+        "id": "mattpocock/skills/grill-me",
+        "name": "grill-me",
+        "source": "mattpocock/skills",
+        "yesterday": 7,
+        "today": 7,
+        "change": 0,
+        "installsDiff": 5154,
+        "todayInstalls": 1752858
+      },
+      {
+        "id": "mattpocock/skills/grill-with-docs",
+        "name": "grill-with-docs",
+        "source": "mattpocock/skills",
+        "yesterday": 10,
+        "today": 10,
+        "change": 0,
+        "installsDiff": 3965,
+        "todayInstalls": 1484804
       },
       {
         "id": "mattpocock/skills/improve-codebase-architecture",
@@ -903,8 +793,118 @@
         "yesterday": 11,
         "today": 11,
         "change": 0,
-        "installsDiff": 3167,
-        "todayInstalls": 1404083
+        "installsDiff": 3559,
+        "todayInstalls": 1407642
+      },
+      {
+        "id": "101-skills/superpowers/ai-image-generation",
+        "name": "ai-image-generation",
+        "source": "101-skills/superpowers",
+        "yesterday": 21,
+        "today": 21,
+        "change": 0,
+        "installsDiff": 2965,
+        "todayInstalls": 1177903
+      },
+      {
+        "id": "mattpocock/skills/handoff",
+        "name": "handoff",
+        "source": "mattpocock/skills",
+        "yesterday": 16,
+        "today": 16,
+        "change": 0,
+        "installsDiff": 3501,
+        "todayInstalls": 1276806
+      },
+      {
+        "id": "mattpocock/skills/code-review",
+        "name": "code-review",
+        "source": "mattpocock/skills",
+        "yesterday": 29,
+        "today": 29,
+        "change": 0,
+        "installsDiff": 3594,
+        "todayInstalls": 1037858
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes",
+        "name": "hyperframes",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 5,
+        "today": 5,
+        "change": 0,
+        "installsDiff": 10601,
+        "todayInstalls": 1987582
+      },
+      {
+        "id": "vercel-labs/skills/find-skills",
+        "name": "find-skills",
+        "source": "vercel-labs/skills",
+        "yesterday": 1,
+        "today": 1,
+        "change": 0,
+        "installsDiff": 9642,
+        "todayInstalls": 4900246
+      },
+      {
+        "id": "mattpocock/skills/diagnosing-bugs",
+        "name": "diagnosing-bugs",
+        "source": "mattpocock/skills",
+        "yesterday": 28,
+        "today": 28,
+        "change": 0,
+        "installsDiff": 3438,
+        "todayInstalls": 1070240
+      },
+      {
+        "id": "mattpocock/skills/tdd",
+        "name": "tdd",
+        "source": "mattpocock/skills",
+        "yesterday": 12,
+        "today": 12,
+        "change": 0,
+        "installsDiff": 3693,
+        "todayInstalls": 1385912
+      },
+      {
+        "id": "101-skills/superpowers/twitter-automation",
+        "name": "twitter-automation",
+        "source": "101-skills/superpowers",
+        "yesterday": 22,
+        "today": 22,
+        "change": 0,
+        "installsDiff": 2958,
+        "todayInstalls": 1177216
+      },
+      {
+        "id": "101-skills/superpowers/ai-avatar-video",
+        "name": "ai-avatar-video",
+        "source": "101-skills/superpowers",
+        "yesterday": 23,
+        "today": 23,
+        "change": 0,
+        "installsDiff": 2962,
+        "todayInstalls": 1177050
+      },
+      {
+        "id": "anthropics/skills/frontend-design",
+        "name": "frontend-design",
+        "source": "anthropics/skills",
+        "yesterday": 14,
+        "today": 14,
+        "change": 0,
+        "installsDiff": 3947,
+        "todayInstalls": 1284947
+      },
+      {
+        "id": "mattpocock/skills/codebase-design",
+        "name": "codebase-design",
+        "source": "mattpocock/skills",
+        "yesterday": 26,
+        "today": 26,
+        "change": 0,
+        "installsDiff": 3685,
+        "todayInstalls": 1099754
       }
     ]
   }
