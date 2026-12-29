@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "top30": [
     {
       "rank": 1,
       "id": "vercel-labs/skills/find-skills",
       "name": "find-skills",
       "source": "vercel-labs/skills",
-      "installs": 4932035,
+      "installs": 4937398,
       "weeklyInstalls": [
         110096,
         109742,
@@ -26,7 +26,7 @@
       "id": "vercel-labs/agent-browser/agent-browser",
       "name": "agent-browser",
       "source": "vercel-labs/agent-browser",
-      "installs": 2273984,
+      "installs": 2277856,
       "weeklyInstalls": [
         103316,
         103012,
@@ -46,7 +46,7 @@
       "id": "heygen-com/hyperframes/hyperframes-cli",
       "name": "hyperframes-cli",
       "source": "heygen-com/hyperframes",
-      "installs": 2068658,
+      "installs": 2080429,
       "weeklyInstalls": [
         103285,
         103703,
@@ -66,7 +66,7 @@
       "id": "heygen-com/hyperframes/hyperframes",
       "name": "hyperframes",
       "source": "heygen-com/hyperframes",
-      "installs": 2045775,
+      "installs": 2057884,
       "weeklyInstalls": [
         103215,
         104944,
@@ -86,7 +86,7 @@
       "id": "heygen-com/hyperframes/media-use",
       "name": "media-use",
       "source": "heygen-com/hyperframes",
-      "installs": 1940559,
+      "installs": 1952009,
       "weeklyInstalls": [
         104156,
         103911,
@@ -106,7 +106,7 @@
       "id": "mattpocock/skills/grill-me",
       "name": "grill-me",
       "source": "mattpocock/skills",
-      "installs": 1775477,
+      "installs": 1780252,
       "weeklyInstalls": [
         41260,
         38630,
@@ -126,7 +126,7 @@
       "id": "heygen-com/hyperframes/hyperframes-registry",
       "name": "hyperframes-registry",
       "source": "heygen-com/hyperframes",
-      "installs": 1802009,
+      "installs": 1813221,
       "weeklyInstalls": [
         98018,
         97534,
@@ -146,7 +146,7 @@
       "id": "mattpocock/skills/grill-with-docs",
       "name": "grill-with-docs",
       "source": "mattpocock/skills",
-      "installs": 1501246,
+      "installs": 1504421,
       "weeklyInstalls": [
         35476,
         30875,
@@ -166,7 +166,7 @@
       "id": "mattpocock/skills/improve-codebase-architecture",
       "name": "improve-codebase-architecture",
       "source": "mattpocock/skills",
-      "installs": 1422012,
+      "installs": 1424839,
       "weeklyInstalls": [
         33691,
         28230,
@@ -186,7 +186,7 @@
       "id": "mattpocock/skills/tdd",
       "name": "tdd",
       "source": "mattpocock/skills",
-      "installs": 1401042,
+      "installs": 1403945,
       "weeklyInstalls": [
         32876,
         28168,
@@ -206,7 +206,7 @@
       "id": "mattpocock/skills/grilling",
       "name": "grilling",
       "source": "mattpocock/skills",
-      "installs": 1341721,
+      "installs": 1346483,
       "weeklyInstalls": [
         40707,
         37091,
@@ -226,7 +226,7 @@
       "id": "anthropics/skills/frontend-design",
       "name": "frontend-design",
       "source": "anthropics/skills",
-      "installs": 1305265,
+      "installs": 1309119,
       "weeklyInstalls": [
         30893,
         30153,
@@ -246,7 +246,7 @@
       "id": "mattpocock/skills/setup-matt-pocock-skills",
       "name": "setup-matt-pocock-skills",
       "source": "mattpocock/skills",
-      "installs": 1295477,
+      "installs": 1298233,
       "weeklyInstalls": [
         30479,
         26686,
@@ -266,7 +266,7 @@
       "id": "mattpocock/skills/handoff",
       "name": "handoff",
       "source": "mattpocock/skills",
-      "installs": 1291417,
+      "installs": 1294183,
       "weeklyInstalls": [
         32356,
         27123,
@@ -286,7 +286,7 @@
       "id": "mattpocock/skills/prototype",
       "name": "prototype",
       "source": "mattpocock/skills",
-      "installs": 1230947,
+      "installs": 1233579,
       "weeklyInstalls": [
         30624,
         26713,
@@ -306,7 +306,7 @@
       "id": "mattpocock/skills/triage",
       "name": "triage",
       "source": "mattpocock/skills",
-      "installs": 1211149,
+      "installs": 1213544,
       "weeklyInstalls": [
         28197,
         24497,
@@ -326,7 +326,7 @@
       "id": "remotion-dev/skills/remotion-best-practices",
       "name": "remotion-best-practices",
       "source": "remotion-dev/skills",
-      "installs": 1183785,
+      "installs": 1191657,
       "weeklyInstalls": [
         47586,
         56019,
@@ -346,7 +346,7 @@
       "id": "mattpocock/skills/domain-modeling",
       "name": "domain-modeling",
       "source": "mattpocock/skills",
-      "installs": 1158879,
+      "installs": 1162148,
       "weeklyInstalls": [
         33611,
         30217,
@@ -366,7 +366,7 @@
       "id": "mattpocock/skills/codebase-design",
       "name": "codebase-design",
       "source": "mattpocock/skills",
-      "installs": 1114690,
+      "installs": 1117512,
       "weeklyInstalls": [
         33857,
         28531,
@@ -386,7 +386,7 @@
       "id": "mattpocock/skills/teach",
       "name": "teach",
       "source": "mattpocock/skills",
-      "installs": 1090380,
+      "installs": 1092971,
       "weeklyInstalls": [
         29536,
         25831,
@@ -406,7 +406,7 @@
       "id": "mattpocock/skills/diagnosing-bugs",
       "name": "diagnosing-bugs",
       "source": "mattpocock/skills",
-      "installs": 1084202,
+      "installs": 1086852,
       "weeklyInstalls": [
         31964,
         27312,
@@ -426,7 +426,7 @@
       "id": "mattpocock/skills/code-review",
       "name": "code-review",
       "source": "mattpocock/skills",
-      "installs": 1052373,
+      "installs": 1055190,
       "weeklyInstalls": [
         33766,
         28371,
@@ -446,7 +446,7 @@
       "id": "vercel-labs/agent-skills/web-design-guidelines",
       "name": "web-design-guidelines",
       "source": "vercel-labs/agent-skills",
-      "installs": 1028034,
+      "installs": 1031201,
       "weeklyInstalls": [
         26986,
         26859,
@@ -466,7 +466,7 @@
       "id": "vercel-labs/agent-skills/vercel-react-best-practices",
       "name": "vercel-react-best-practices",
       "source": "vercel-labs/agent-skills",
-      "installs": 1023395,
+      "installs": 1025731,
       "weeklyInstalls": [
         20702,
         20633,
@@ -486,7 +486,7 @@
       "id": "heygen-com/hyperframes/hyperframes-animation",
       "name": "hyperframes-animation",
       "source": "heygen-com/hyperframes",
-      "installs": 1006256,
+      "installs": 1006270,
       "weeklyInstalls": [
         243,
         223,
@@ -506,7 +506,7 @@
       "id": "mattpocock/skills/implement",
       "name": "implement",
       "source": "mattpocock/skills",
-      "installs": 1010770,
+      "installs": 1013360,
       "weeklyInstalls": [
         30350,
         25860,
@@ -526,7 +526,7 @@
       "id": "mattpocock/skills/ask-matt",
       "name": "ask-matt",
       "source": "mattpocock/skills",
-      "installs": 981973,
+      "installs": 984335,
       "weeklyInstalls": [
         27810,
         23861,
@@ -546,7 +546,7 @@
       "id": "mattpocock/skills/to-spec",
       "name": "to-spec",
       "source": "mattpocock/skills",
-      "installs": 962528,
+      "installs": 965310,
       "weeklyInstalls": [
         31231,
         27333,
@@ -566,7 +566,7 @@
       "id": "microsoft/azure-skills/microsoft-foundry",
       "name": "microsoft-foundry",
       "source": "microsoft/azure-skills",
-      "installs": 956331,
+      "installs": 960583,
       "weeklyInstalls": [
         75545,
         56233,
@@ -586,7 +586,7 @@
       "id": "mattpocock/skills/to-tickets",
       "name": "to-tickets",
       "source": "mattpocock/skills",
-      "installs": 956221,
+      "installs": 958925,
       "weeklyInstalls": [
         30992,
         26950,
@@ -607,294 +607,14 @@
     "dropped": [],
     "rankChanges": [
       {
-        "id": "anthropics/skills/frontend-design",
-        "name": "frontend-design",
-        "source": "anthropics/skills",
-        "yesterday": 12,
-        "today": 12,
-        "change": 0,
-        "installsDiff": 3276,
-        "todayInstalls": 1305265
-      },
-      {
         "id": "vercel-labs/agent-skills/vercel-react-best-practices",
         "name": "vercel-react-best-practices",
         "source": "vercel-labs/agent-skills",
         "yesterday": 24,
         "today": 24,
         "change": 0,
-        "installsDiff": 2024,
-        "todayInstalls": 1023395
-      },
-      {
-        "id": "mattpocock/skills/handoff",
-        "name": "handoff",
-        "source": "mattpocock/skills",
-        "yesterday": 14,
-        "today": 14,
-        "change": 0,
-        "installsDiff": 2180,
-        "todayInstalls": 1291417
-      },
-      {
-        "id": "vercel-labs/agent-browser/agent-browser",
-        "name": "agent-browser",
-        "source": "vercel-labs/agent-browser",
-        "yesterday": 2,
-        "today": 2,
-        "change": 0,
-        "installsDiff": 5135,
-        "todayInstalls": 2273984
-      },
-      {
-        "id": "mattpocock/skills/grill-with-docs",
-        "name": "grill-with-docs",
-        "source": "mattpocock/skills",
-        "yesterday": 8,
-        "today": 8,
-        "change": 0,
-        "installsDiff": 2470,
-        "todayInstalls": 1501246
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes-cli",
-        "name": "hyperframes-cli",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 3,
-        "today": 3,
-        "change": 0,
-        "installsDiff": 10698,
-        "todayInstalls": 2068658
-      },
-      {
-        "id": "mattpocock/skills/grill-me",
-        "name": "grill-me",
-        "source": "mattpocock/skills",
-        "yesterday": 6,
-        "today": 6,
-        "change": 0,
-        "installsDiff": 3591,
-        "todayInstalls": 1775477
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes-registry",
-        "name": "hyperframes-registry",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 7,
-        "today": 7,
-        "change": 0,
-        "installsDiff": 10098,
-        "todayInstalls": 1802009
-      },
-      {
-        "id": "mattpocock/skills/tdd",
-        "name": "tdd",
-        "source": "mattpocock/skills",
-        "yesterday": 10,
-        "today": 10,
-        "change": 0,
-        "installsDiff": 2220,
-        "todayInstalls": 1401042
-      },
-      {
-        "id": "mattpocock/skills/prototype",
-        "name": "prototype",
-        "source": "mattpocock/skills",
-        "yesterday": 15,
-        "today": 15,
-        "change": 0,
-        "installsDiff": 2077,
-        "todayInstalls": 1230947
-      },
-      {
-        "id": "mattpocock/skills/teach",
-        "name": "teach",
-        "source": "mattpocock/skills",
-        "yesterday": 20,
-        "today": 20,
-        "change": 0,
-        "installsDiff": 2025,
-        "todayInstalls": 1090380
-      },
-      {
-        "id": "mattpocock/skills/to-tickets",
-        "name": "to-tickets",
-        "source": "mattpocock/skills",
-        "yesterday": 30,
-        "today": 30,
-        "change": 0,
-        "installsDiff": 2123,
-        "todayInstalls": 956221
-      },
-      {
-        "id": "mattpocock/skills/diagnosing-bugs",
-        "name": "diagnosing-bugs",
-        "source": "mattpocock/skills",
-        "yesterday": 21,
-        "today": 21,
-        "change": 0,
-        "installsDiff": 2050,
-        "todayInstalls": 1084202
-      },
-      {
-        "id": "mattpocock/skills/improve-codebase-architecture",
-        "name": "improve-codebase-architecture",
-        "source": "mattpocock/skills",
-        "yesterday": 9,
-        "today": 9,
-        "change": 0,
-        "installsDiff": 2165,
-        "todayInstalls": 1422012
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes",
-        "name": "hyperframes",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 4,
-        "today": 4,
-        "change": 0,
-        "installsDiff": 10765,
-        "todayInstalls": 2045775
-      },
-      {
-        "id": "mattpocock/skills/setup-matt-pocock-skills",
-        "name": "setup-matt-pocock-skills",
-        "source": "mattpocock/skills",
-        "yesterday": 13,
-        "today": 13,
-        "change": 0,
-        "installsDiff": 2119,
-        "todayInstalls": 1295477
-      },
-      {
-        "id": "vercel-labs/skills/find-skills",
-        "name": "find-skills",
-        "source": "vercel-labs/skills",
-        "yesterday": 1,
-        "today": 1,
-        "change": 0,
-        "installsDiff": 4769,
-        "todayInstalls": 4932035
-      },
-      {
-        "id": "heygen-com/hyperframes/media-use",
-        "name": "media-use",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 5,
-        "today": 5,
-        "change": 0,
-        "installsDiff": 10409,
-        "todayInstalls": 1940559
-      },
-      {
-        "id": "mattpocock/skills/code-review",
-        "name": "code-review",
-        "source": "mattpocock/skills",
-        "yesterday": 22,
-        "today": 22,
-        "change": 0,
-        "installsDiff": 2163,
-        "todayInstalls": 1052373
-      },
-      {
-        "id": "microsoft/azure-skills/microsoft-foundry",
-        "name": "microsoft-foundry",
-        "source": "microsoft/azure-skills",
-        "yesterday": 29,
-        "today": 29,
-        "change": 0,
-        "installsDiff": 1139,
-        "todayInstalls": 956331
-      },
-      {
-        "id": "mattpocock/skills/triage",
-        "name": "triage",
-        "source": "mattpocock/skills",
-        "yesterday": 16,
-        "today": 16,
-        "change": 0,
-        "installsDiff": 1838,
-        "todayInstalls": 1211149
-      },
-      {
-        "id": "mattpocock/skills/codebase-design",
-        "name": "codebase-design",
-        "source": "mattpocock/skills",
-        "yesterday": 19,
-        "today": 19,
-        "change": 0,
-        "installsDiff": 2249,
-        "todayInstalls": 1114690
-      },
-      {
-        "id": "mattpocock/skills/domain-modeling",
-        "name": "domain-modeling",
-        "source": "mattpocock/skills",
-        "yesterday": 18,
-        "today": 18,
-        "change": 0,
-        "installsDiff": 2538,
-        "todayInstalls": 1158879
-      },
-      {
-        "id": "mattpocock/skills/ask-matt",
-        "name": "ask-matt",
-        "source": "mattpocock/skills",
-        "yesterday": 27,
-        "today": 27,
-        "change": 0,
-        "installsDiff": 1836,
-        "todayInstalls": 981973
-      },
-      {
-        "id": "heygen-com/hyperframes/hyperframes-animation",
-        "name": "hyperframes-animation",
-        "source": "heygen-com/hyperframes",
-        "yesterday": 25,
-        "today": 25,
-        "change": 0,
-        "installsDiff": 16,
-        "todayInstalls": 1006256
-      },
-      {
-        "id": "vercel-labs/agent-skills/web-design-guidelines",
-        "name": "web-design-guidelines",
-        "source": "vercel-labs/agent-skills",
-        "yesterday": 23,
-        "today": 23,
-        "change": 0,
-        "installsDiff": 2987,
-        "todayInstalls": 1028034
-      },
-      {
-        "id": "mattpocock/skills/implement",
-        "name": "implement",
-        "source": "mattpocock/skills",
-        "yesterday": 26,
-        "today": 26,
-        "change": 0,
-        "installsDiff": 2015,
-        "todayInstalls": 1010770
-      },
-      {
-        "id": "mattpocock/skills/grilling",
-        "name": "grilling",
-        "source": "mattpocock/skills",
-        "yesterday": 11,
-        "today": 11,
-        "change": 0,
-        "installsDiff": 3583,
-        "todayInstalls": 1341721
-      },
-      {
-        "id": "remotion-dev/skills/remotion-best-practices",
-        "name": "remotion-best-practices",
-        "source": "remotion-dev/skills",
-        "yesterday": 17,
-        "today": 17,
-        "change": 0,
-        "installsDiff": 8030,
-        "todayInstalls": 1183785
+        "installsDiff": 2336,
+        "todayInstalls": 1025731
       },
       {
         "id": "mattpocock/skills/to-spec",
@@ -903,8 +623,288 @@
         "yesterday": 28,
         "today": 28,
         "change": 0,
-        "installsDiff": 2172,
-        "todayInstalls": 962528
+        "installsDiff": 2782,
+        "todayInstalls": 965310
+      },
+      {
+        "id": "heygen-com/hyperframes/media-use",
+        "name": "media-use",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 5,
+        "today": 5,
+        "change": 0,
+        "installsDiff": 11450,
+        "todayInstalls": 1952009
+      },
+      {
+        "id": "vercel-labs/agent-browser/agent-browser",
+        "name": "agent-browser",
+        "source": "vercel-labs/agent-browser",
+        "yesterday": 2,
+        "today": 2,
+        "change": 0,
+        "installsDiff": 3872,
+        "todayInstalls": 2277856
+      },
+      {
+        "id": "mattpocock/skills/to-tickets",
+        "name": "to-tickets",
+        "source": "mattpocock/skills",
+        "yesterday": 30,
+        "today": 30,
+        "change": 0,
+        "installsDiff": 2704,
+        "todayInstalls": 958925
+      },
+      {
+        "id": "mattpocock/skills/domain-modeling",
+        "name": "domain-modeling",
+        "source": "mattpocock/skills",
+        "yesterday": 18,
+        "today": 18,
+        "change": 0,
+        "installsDiff": 3269,
+        "todayInstalls": 1162148
+      },
+      {
+        "id": "vercel-labs/agent-skills/web-design-guidelines",
+        "name": "web-design-guidelines",
+        "source": "vercel-labs/agent-skills",
+        "yesterday": 23,
+        "today": 23,
+        "change": 0,
+        "installsDiff": 3167,
+        "todayInstalls": 1031201
+      },
+      {
+        "id": "mattpocock/skills/improve-codebase-architecture",
+        "name": "improve-codebase-architecture",
+        "source": "mattpocock/skills",
+        "yesterday": 9,
+        "today": 9,
+        "change": 0,
+        "installsDiff": 2827,
+        "todayInstalls": 1424839
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes-registry",
+        "name": "hyperframes-registry",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 7,
+        "today": 7,
+        "change": 0,
+        "installsDiff": 11212,
+        "todayInstalls": 1813221
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes",
+        "name": "hyperframes",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 4,
+        "today": 4,
+        "change": 0,
+        "installsDiff": 12109,
+        "todayInstalls": 2057884
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes-cli",
+        "name": "hyperframes-cli",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 3,
+        "today": 3,
+        "change": 0,
+        "installsDiff": 11771,
+        "todayInstalls": 2080429
+      },
+      {
+        "id": "mattpocock/skills/triage",
+        "name": "triage",
+        "source": "mattpocock/skills",
+        "yesterday": 16,
+        "today": 16,
+        "change": 0,
+        "installsDiff": 2395,
+        "todayInstalls": 1213544
+      },
+      {
+        "id": "mattpocock/skills/diagnosing-bugs",
+        "name": "diagnosing-bugs",
+        "source": "mattpocock/skills",
+        "yesterday": 21,
+        "today": 21,
+        "change": 0,
+        "installsDiff": 2650,
+        "todayInstalls": 1086852
+      },
+      {
+        "id": "mattpocock/skills/prototype",
+        "name": "prototype",
+        "source": "mattpocock/skills",
+        "yesterday": 15,
+        "today": 15,
+        "change": 0,
+        "installsDiff": 2632,
+        "todayInstalls": 1233579
+      },
+      {
+        "id": "mattpocock/skills/implement",
+        "name": "implement",
+        "source": "mattpocock/skills",
+        "yesterday": 26,
+        "today": 26,
+        "change": 0,
+        "installsDiff": 2590,
+        "todayInstalls": 1013360
+      },
+      {
+        "id": "mattpocock/skills/teach",
+        "name": "teach",
+        "source": "mattpocock/skills",
+        "yesterday": 20,
+        "today": 20,
+        "change": 0,
+        "installsDiff": 2591,
+        "todayInstalls": 1092971
+      },
+      {
+        "id": "mattpocock/skills/tdd",
+        "name": "tdd",
+        "source": "mattpocock/skills",
+        "yesterday": 10,
+        "today": 10,
+        "change": 0,
+        "installsDiff": 2903,
+        "todayInstalls": 1403945
+      },
+      {
+        "id": "mattpocock/skills/grill-with-docs",
+        "name": "grill-with-docs",
+        "source": "mattpocock/skills",
+        "yesterday": 8,
+        "today": 8,
+        "change": 0,
+        "installsDiff": 3175,
+        "todayInstalls": 1504421
+      },
+      {
+        "id": "mattpocock/skills/ask-matt",
+        "name": "ask-matt",
+        "source": "mattpocock/skills",
+        "yesterday": 27,
+        "today": 27,
+        "change": 0,
+        "installsDiff": 2362,
+        "todayInstalls": 984335
+      },
+      {
+        "id": "mattpocock/skills/codebase-design",
+        "name": "codebase-design",
+        "source": "mattpocock/skills",
+        "yesterday": 19,
+        "today": 19,
+        "change": 0,
+        "installsDiff": 2822,
+        "todayInstalls": 1117512
+      },
+      {
+        "id": "mattpocock/skills/handoff",
+        "name": "handoff",
+        "source": "mattpocock/skills",
+        "yesterday": 14,
+        "today": 14,
+        "change": 0,
+        "installsDiff": 2766,
+        "todayInstalls": 1294183
+      },
+      {
+        "id": "remotion-dev/skills/remotion-best-practices",
+        "name": "remotion-best-practices",
+        "source": "remotion-dev/skills",
+        "yesterday": 17,
+        "today": 17,
+        "change": 0,
+        "installsDiff": 7872,
+        "todayInstalls": 1191657
+      },
+      {
+        "id": "vercel-labs/skills/find-skills",
+        "name": "find-skills",
+        "source": "vercel-labs/skills",
+        "yesterday": 1,
+        "today": 1,
+        "change": 0,
+        "installsDiff": 5363,
+        "todayInstalls": 4937398
+      },
+      {
+        "id": "microsoft/azure-skills/microsoft-foundry",
+        "name": "microsoft-foundry",
+        "source": "microsoft/azure-skills",
+        "yesterday": 29,
+        "today": 29,
+        "change": 0,
+        "installsDiff": 4252,
+        "todayInstalls": 960583
+      },
+      {
+        "id": "mattpocock/skills/grilling",
+        "name": "grilling",
+        "source": "mattpocock/skills",
+        "yesterday": 11,
+        "today": 11,
+        "change": 0,
+        "installsDiff": 4762,
+        "todayInstalls": 1346483
+      },
+      {
+        "id": "mattpocock/skills/setup-matt-pocock-skills",
+        "name": "setup-matt-pocock-skills",
+        "source": "mattpocock/skills",
+        "yesterday": 13,
+        "today": 13,
+        "change": 0,
+        "installsDiff": 2756,
+        "todayInstalls": 1298233
+      },
+      {
+        "id": "heygen-com/hyperframes/hyperframes-animation",
+        "name": "hyperframes-animation",
+        "source": "heygen-com/hyperframes",
+        "yesterday": 25,
+        "today": 25,
+        "change": 0,
+        "installsDiff": 14,
+        "todayInstalls": 1006270
+      },
+      {
+        "id": "anthropics/skills/frontend-design",
+        "name": "frontend-design",
+        "source": "anthropics/skills",
+        "yesterday": 12,
+        "today": 12,
+        "change": 0,
+        "installsDiff": 3854,
+        "todayInstalls": 1309119
+      },
+      {
+        "id": "mattpocock/skills/code-review",
+        "name": "code-review",
+        "source": "mattpocock/skills",
+        "yesterday": 22,
+        "today": 22,
+        "change": 0,
+        "installsDiff": 2817,
+        "todayInstalls": 1055190
+      },
+      {
+        "id": "mattpocock/skills/grill-me",
+        "name": "grill-me",
+        "source": "mattpocock/skills",
+        "yesterday": 6,
+        "today": 6,
+        "change": 0,
+        "installsDiff": 4775,
+        "todayInstalls": 1780252
       }
     ]
   }
